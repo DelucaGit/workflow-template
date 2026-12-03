@@ -42,7 +42,7 @@ Bara en task ger kod och en PR.
 
 Undantag: en epic i *Backlog* får sakna PRD och milestone tills den planeras in i en version. Innan den flyttas till *Ready* ska den kopplas till en PRD.
 
-**Språk:** allt som skrivs i GitHub (issues, PR:er, commits, mallar, labels) skrivs på engelska. `WORKFLOW.md` är på svenska.
+**Språk:** allt som skrivs i GitHub (issues, PR:er, commits, mallar, labels) skrivs på engelska. `WORKFLOW.md` är på svenska. Undantag: `Portfolio:`-raden i en PR skrivs på svenska (se regel 7).
 
 ## 2. Beroenden och filer
 
@@ -101,6 +101,7 @@ En issue-mall per typ. Fet text är obligatoriskt. Titelprefix: `[PRD]`, `[Epic]
 - Branch: `task/<issue-nummer>-<kort-namn>`, till exempel `task/42-login-form`. Buggar: `bug/<nummer>-<namn>`. Alla utgår från `main`.
 - Commits börjar med issue-numret: `[#42] Add login form`.
 - En PR per task. Titel `[Task] ...`, och beskrivningen innehåller `Closes #<nummer>`, vad som ändrades, hur det testades och vilka filer som berördes. En fil utanför tasken ska förklaras.
+- Sist i beskrivningen står en rad `Portfolio: <mening>`: en kort mening på svenska som börjar med ett verb och saknar punkt, utan issue-nummer, prefix eller kod, till exempel `Portfolio: Visa en karta till Arabyvallen på kontaktsidan`. Den visas för varje merge på portfoliosidan i stället för titeln. Checken `Check the portfolio line` fallerar tills raden finns. Raden får ändras även efter merge.
 - Merge: squash merge, branchen raderas efteråt.
 - Ingen direkt push till `main`: allt går via PR. Det är en överenskommelse och inte en teknisk spärr (GitHub kräver Pro för skydd i privata repon). En PR mergas först när tasken inte har öppna blockerare.
 
